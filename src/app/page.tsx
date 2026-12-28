@@ -4,7 +4,6 @@ import { MarqueeBand } from "@/components/marquee-band";
 import { WorkSection } from "@/components/work-section";
 import { AboutSection } from "@/components/about-section";
 import { StackSection } from "@/components/stack-section";
-import { DailySignalSection } from "@/components/daily-signal-section";
 import { ContactSection } from "@/components/contact-section";
 import { SiteFooter } from "@/components/site-footer";
 import { PROFILE } from "@/data/portfolio";
@@ -59,7 +58,6 @@ export default function Home() {
         <WorkSection />
         <AboutSection />
         <StackSection />
-        <DailySignalSection />
         <ContactSection />
       </main>
       <div data-page-content>

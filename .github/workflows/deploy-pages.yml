@@ -4,7 +4,7 @@ on:
   push:
     branches: ["main"]
   workflow_run:
-    workflows: ["Daily Signal Update"]
+    workflows: ["Daily Update"]
     types: [completed]
   workflow_dispatch:
 

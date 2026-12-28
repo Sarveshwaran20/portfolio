@@ -1,4 +1,5 @@
 import { withBasePath } from "@/lib/site";
+import githubPulse from "@/data/github-pulse.json";
 
 export type ProjectCategory = "AI & Data" | "Systems" | "Security" | "Web";
 
@@ -44,8 +45,7 @@ export const NAV_ITEMS = [
   { id: "work", label: "Work", index: "01" },
   { id: "about", label: "About", index: "02" },
   { id: "stack", label: "Toolkit", index: "03" },
-  { id: "signal", label: "Daily", index: "04" },
-  { id: "contact", label: "Contact", index: "05" },
+  { id: "contact", label: "Contact", index: "04" },
 ] as const;
 
 export const PROJECT_FILTERS: Array<"All" | ProjectCategory> = [
@@ -374,7 +374,11 @@ export const STATS: Array<{
   pad?: boolean;
   plain?: boolean;
 }> = [
-  { value: 65, suffix: "+", label: "Public repositories" },
+  {
+    value: Math.max(65, githubPulse.github.publicRepos),
+    suffix: "+",
+    label: "Public repositories",
+  },
   { value: 30, suffix: "+", label: "Tools & frameworks" },
   { value: 7, suffix: "", label: "Featured builds", pad: true },
   { value: 2020, suffix: "", label: "Coding since", plain: true },

@@ -1,0 +1,36 @@
+{
+  "username": "Sarveshwaran20",
+  "updatedAt": "2026-12-28T08:00:00+05:30",
+  "streakDays": 5,
+  "github": {
+    "publicRepos": 65,
+    "followers": 18,
+    "totalStars": 24,
+    "latestRepo": {
+      "name": "blackwire-osint",
+      "description": "A global OSINT and live telemetry console for aircraft, vessels, satellites and cameras.",
+      "language": "TypeScript",
+      "url": "https://github.com/Sarveshwaran20/blackwire-osint",
+      "pushedAt": "2026-12-28T02:30:00Z"
+    },
+    "topLanguages": [
+      "TypeScript",
+      "Python",
+      "JavaScript",
+      "C#"
+    ]
+  },
+  "entries": [
+    {
+      "id": "2026-12-28",
+      "sequence": 5,
+      "date": "2026-12-28",
+      "category": "Systems",
+      "title": "Backpressure before buffering",
+      "note": "When live telemetry spikes, unbounded queues hide latency until memory fails. Drop stale frames early or coalesce by entity ID so the UI always renders the newest state.",
+      "metricLabel": "Pattern",
+      "metricValue": "Latest-wins ring buffer",
+      "repoSpotlight": "blackwire-osint"
+    }
+  ]
+}

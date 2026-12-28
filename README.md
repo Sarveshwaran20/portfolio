@@ -15,7 +15,7 @@ Personal portfolio website for **Sarveshwaran Krishnan**, a software and game de
 - Filterable **Selected Work** showcase with custom animated SVG project covers and case-study modal navigation
 - **About** section with animated counters, education, OWASP SREC leadership, and résumé download
 - Keyboard-accessible **Toolkit** tabs covering Languages, Frontend, Backend & Data, AI & Visualisation, Cloud & Tools, and Game Development
-- **Daily Signal** section with rotating daily engineering dispatches and GitHub telemetry, automatically updated once daily via GitHub Actions (`.github/workflows/daily-signal.yml`)
+- Automated daily GitHub pulse & repo stat refresh via GitHub Actions (`.github/workflows/daily-update.yml`) and static deployment to GitHub Pages (`.github/workflows/deploy-pages.yml`)
 - Global `⌘K` / `Ctrl+K` command palette for navigating sections, opening projects, copying email, toggling theme, and jumping to profiles
 - Inverted high-contrast **Contact** panel with validated `mailto:` composer and clipboard copy toast
 - SEO metadata, Open Graph image, JSON-LD `Person` schema, `manifest.webmanifest`, `robots.txt`, and `sitemap.xml`

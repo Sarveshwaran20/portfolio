@@ -157,7 +157,7 @@ export function ContactSection() {
               <div className="lg:col-span-6">
                 <div className="flex items-center gap-3">
                   <span className="font-mono text-[11px] tracking-[0.2em] text-panel-accent">
-                    05
+                    04
                   </span>
                   <span className="h-px w-8 bg-panel-accent/60" aria-hidden="true" />
                   <span className="label-mono text-panel-muted">Contact</span>

@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
-const DATA_PATH = path.join(ROOT, "src", "data", "daily-signal.json");
+const DATA_PATH = path.join(ROOT, "src", "data", "github-pulse.json");
 const USERNAME = process.env.GITHUB_USERNAME || "Sarveshwaran20";
 const MAX_ENTRIES = 30;
 
@@ -308,7 +308,7 @@ async function main() {
 
   fs.writeFileSync(DATA_PATH, `${JSON.stringify(nextData, null, 2)}\n`, "utf8");
   console.log(
-    `Updated daily-signal.json for ${today} (${entries.length} entries, latest repo: ${github.latestRepo?.name})`,
+    `Updated github-pulse.json for ${today} (${entries.length} entries, latest repo: ${github.latestRepo?.name})`,
   );
 }
 

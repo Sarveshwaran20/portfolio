@@ -21,7 +21,6 @@ import {
   Layers,
   Mail,
   Moon,
-  Radio,
   Search,
   Sun,
   User,
@@ -56,7 +55,6 @@ const NAV_ICONS: Record<string, ReactNode> = {
   work: <Layers className="size-4" strokeWidth={1.8} />,
   about: <User className="size-4" strokeWidth={1.8} />,
   stack: <Code2 className="size-4" strokeWidth={1.8} />,
-  signal: <Radio className="size-4" strokeWidth={1.8} />,
   contact: <Mail className="size-4" strokeWidth={1.8} />,
 };
 
@@ -125,19 +123,12 @@ export function CommandPalette({
                 ]),
                 ...EXTRA_TOOLS,
               ].join(" ")
-            : nav.id === "signal"
-              ? "daily signal dispatch github pulse automated commit cron"
-              : "";
+            : "";
 
         return {
           id: `nav-${nav.id}`,
           group: "Navigate" as const,
-          label:
-            nav.id === "stack"
-              ? "Toolkit"
-              : nav.id === "signal"
-                ? "Daily Signal"
-                : nav.label,
+          label: nav.id === "stack" ? "Toolkit" : nav.label,
           hint: `Section ${nav.index}`,
           keywords: `go to section ${nav.id} ${nav.label} ${stackKeywords}`,
           icon: NAV_ICONS[nav.id],
