@@ -5,7 +5,7 @@ import {
   Space_Grotesk,
 } from "next/font/google";
 import { PROFILE } from "@/data/portfolio";
-import { getSiteUrl } from "@/lib/site";
+import { getSiteUrl, withBasePath } from "@/lib/site";
 import { Providers } from "@/components/providers";
 import "./globals.css";
 
@@ -30,6 +30,8 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 const siteUrl = getSiteUrl();
+const ogImage = withBasePath("/og.jpg");
+const canonicalUrl = withBasePath("/") || "/";
 const title = "Sarveshwaran Krishnan — Software & Game Developer";
 const description =
   "Portfolio of Sarveshwaran Krishnan, a software and game developer from Coimbatore building real-time data platforms, AI tools, security systems and interactive experiences.";
@@ -59,18 +61,18 @@ export const metadata: Metadata = {
   publisher: PROFILE.name,
   category: "technology",
   alternates: {
-    canonical: "/",
+    canonical: canonicalUrl,
   },
   openGraph: {
     type: "website",
-    url: "/",
+    url: canonicalUrl,
     siteName: "Sarveshwaran Krishnan — Portfolio",
     title,
     description,
     locale: "en_IN",
     images: [
       {
-        url: "/og.jpg",
+        url: ogImage,
         width: 1200,
         height: 630,
         alt: "Sarveshwaran Krishnan — Software & Game Developer. I build systems that turn noise into signal.",
@@ -82,7 +84,7 @@ export const metadata: Metadata = {
     title,
     description,
     creator: "@SarveshwaranK20",
-    images: ["/og.jpg"],
+    images: [ogImage],
   },
   robots: {
     index: true,

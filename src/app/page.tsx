@@ -19,7 +19,7 @@ export default function Home() {
     alternateName: "Sarveshwaran K",
     url: siteUrl,
     mainEntityOfPage: siteUrl,
-    image: `${siteUrl}${PROFILE.avatar}`,
+    image: new URL(PROFILE.avatar, siteUrl).toString(),
     jobTitle: "Software & Game Developer",
     description:
       "Software and game developer from Coimbatore, Tamil Nadu, building real-time data platforms, AI tools, security systems and interactive experiences.",

@@ -1,3 +1,5 @@
+import { withBasePath } from "@/lib/site";
+
 export type ProjectCategory = "AI & Data" | "Systems" | "Security" | "Web";
 
 export type Project = {
@@ -34,8 +36,8 @@ export const PROFILE = {
     "https://www.linkedin.com/in/sarveshwaran-krishnan-883671337",
   x: "https://x.com/SarveshwaranK20",
   threads: "https://www.threads.net/@sarveshwarankrishnan",
-  resume: "/Sarveshwaran-Krishnan-Resume.pdf",
-  avatar: "/images/sarveshwaran.jpg",
+  resume: withBasePath("/Sarveshwaran-Krishnan-Resume.pdf"),
+  avatar: withBasePath("/images/sarveshwaran.jpg"),
 } as const;
 
 export const NAV_ITEMS = [
