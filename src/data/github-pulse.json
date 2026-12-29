@@ -3,21 +3,21 @@
   "updatedAt": "2026-12-29T08:00:00+05:30",
   "streakDays": 5,
   "github": {
-    "publicRepos": 65,
-    "followers": 18,
-    "totalStars": 24,
+    "publicRepos": 66,
+    "followers": 56,
+    "totalStars": 7,
     "latestRepo": {
-      "name": "blackwire-osint",
-      "description": "A global OSINT and live telemetry console for aircraft, vessels, satellites and cameras.",
+      "name": "portfolio",
+      "description": "Personal portfolio website built with Next.js 16, Tailwind CSS, and Motion",
       "language": "TypeScript",
-      "url": "https://github.com/Sarveshwaran20/blackwire-osint",
-      "pushedAt": "2026-12-28T02:30:00Z"
+      "url": "https://github.com/Sarveshwaran20/portfolio",
+      "pushedAt": "2026-12-29T06:33:10Z"
     },
     "topLanguages": [
       "TypeScript",
-      "Python",
+      "HTML",
       "JavaScript",
-      "C#"
+      "Python"
     ]
   },
   "entries": [
