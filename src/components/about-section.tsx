@@ -65,10 +65,10 @@ export function AboutSection() {
                     Personal motto
                   </p>
                   <blockquote className="mt-3 font-serif text-[clamp(1.7rem,2.8vw,2.35rem)] italic leading-[1.08] tracking-[-0.015em]">
-                    “He who fears being conquered is sure of defeat.”
+                    “Every battle is won before it is fought.”
                   </blockquote>
                   <p className="mt-4 font-mono text-[9.5px] uppercase tracking-[0.18em] text-white/55">
-                    — Napoleon Bonaparte
+                    — Sun Tzu, The Art of War
                   </p>
                 </div>
               </div>
