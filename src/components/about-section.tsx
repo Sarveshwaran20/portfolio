@@ -12,7 +12,12 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 import { Counter } from "@/components/ui/counter";
 
-const FOCUS_AREAS = ["Full-Stack", "AI & Data", "Security", "Game Dev"];
+const FOCUS_AREAS = [
+  "Cyber Defense",
+  "OSINT & Telemetry",
+  "AI Systems",
+  "Game & Sim Dev",
+];
 
 export function AboutSection() {
   return (
@@ -30,14 +35,13 @@ export function AboutSection() {
           eyebrow="About"
           title={
             <>
-              Engineer by craft,{" "}
+              Built for the digital{" "}
               <em className="font-serif font-normal italic tracking-[-0.025em] text-accent">
-                builder
-              </em>{" "}
-              by habit.
+                frontline.
+              </em>
             </>
           }
-          description="I care about how things work underneath — and about how they feel in someone's hands once they do."
+          description="I engineer systems where situational awareness, defense, and real-time speed decide the outcome."
         />
 
         <div className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-14">
@@ -64,11 +68,11 @@ export function AboutSection() {
                   <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff8b67]">
                     Personal motto
                   </p>
-                  <blockquote className="mt-3 font-serif text-[clamp(1.7rem,2.8vw,2.35rem)] italic leading-[1.08] tracking-[-0.015em]">
-                    “Never interrupt your enemy when he is making a mistake.”
+                  <blockquote className="mt-3 font-serif text-[clamp(1.65rem,2.7vw,2.25rem)] italic leading-[1.08] tracking-[-0.015em]">
+                    “The modern battlefield runs on signal, deception, and speed.”
                   </blockquote>
                   <p className="mt-4 font-mono text-[9.5px] uppercase tracking-[0.18em] text-white/55">
-                    — Napoleon Bonaparte
+                    — Sarveshwaran Krishnan
                   </p>
                 </div>
               </div>
@@ -104,27 +108,28 @@ export function AboutSection() {
           <div className="lg:col-span-7">
             <Reveal>
               <p className="max-w-[28ch] text-balance text-[clamp(1.45rem,2.3vw,1.95rem)] font-medium leading-[1.35] tracking-[-0.028em] text-fg sm:max-w-[34ch]">
-                I&apos;m Sarveshwaran Krishnan, a software and game developer
-                from Coimbatore who likes the messy middle of building
-                products.
+                I&apos;m Sarveshwaran Krishnan — a software and game developer
+                from Coimbatore building where modern conflict, cyber defense,
+                and real-time code meet.
               </p>
             </Reveal>
 
             <Reveal delay={0.06}>
               <div className="mt-6 grid gap-5 text-[15.5px] leading-[1.8] text-muted">
                 <p>
-                  I&apos;m a Computer Science &amp; Engineering undergraduate at
-                  Sri Ramakrishna Engineering College, and I&apos;ve been coding
-                  since 2020. Over that time I&apos;ve built real-time OSINT
-                  consoles, industrial analytics engines, local-first health
-                  tools, security honeypots and a published VS Code extension —
-                  each one a reason to learn another layer of the stack.
+                  As a Computer Science &amp; Engineering undergraduate at Sri
+                  Ramakrishna Engineering College coding since 2020, I treat
+                  software like tactical infrastructure. From OSINT consoles
+                  like BLACKWIRE that fuse live aircraft, naval AIS, and
+                  satellite telemetry into one battlespace picture, to
+                  multi-protocol honeypots like ATHENA that turn attacker probes
+                  into intelligence, I build systems made for pressure.
                 </p>
                 <p>
-                  As Student Coordinator at the OWASP SREC Chapter, I work with
-                  peers around security and community. My interests sit where
-                  full-stack engineering, AI and security overlap, with game
-                  development as a constant playground for interactive ideas.
+                  As Student Coordinator at the OWASP SREC Chapter, I sharpen
+                  adversarial and defensive craft alongside peers — while using
+                  game development as a proving ground for real-time simulation,
+                  autonomous logic, and split-second decision making.
                 </p>
               </div>
             </Reveal>
