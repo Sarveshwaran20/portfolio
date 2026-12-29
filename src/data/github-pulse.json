@@ -1,6 +1,6 @@
 {
   "username": "Sarveshwaran20",
-  "updatedAt": "2026-12-28T08:00:00+05:30",
+  "updatedAt": "2026-12-29T08:00:00+05:30",
   "streakDays": 5,
   "github": {
     "publicRepos": 65,
@@ -21,6 +21,17 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-29",
+      "sequence": 6,
+      "date": "2026-12-29",
+      "category": "AI & Data",
+      "title": "Move inference off the main thread",
+      "note": "Running quantized ONNX models inside a dedicated Web Worker keeps map panning and pointer interactions locked at 60fps even while classifying frames in the background.",
+      "metricLabel": "Runtime",
+      "metricValue": "Worker + ONNX Web",
+      "repoSpotlight": "blackwire-osint"
+    },
     {
       "id": "2026-12-28",
       "sequence": 5,

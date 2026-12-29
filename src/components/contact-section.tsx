@@ -17,7 +17,7 @@ import { PROFILE } from "@/data/portfolio";
 import { usePortfolioUI } from "@/components/ui-context";
 import { Reveal } from "@/components/ui/reveal";
 import { BrandIcon, type BrandName } from "@/components/ui/brand-icons";
-import { cn } from "@/lib/utils";
+import { cn, copyText } from "@/lib/utils";
 
 type FormValues = {
   name: string;
@@ -73,17 +73,20 @@ export function ContactSection() {
   const [values, setValues] = useState<FormValues>(EMPTY_FORM);
   const [errors, setErrors] = useState<FormErrors>({});
   const [copied, setCopied] = useState(false);
+  const [copiedDraft, setCopiedDraft] = useState(false);
   const [status, setStatus] = useState<"idle" | "opening">("idle");
   const nameRef = useRef<HTMLInputElement>(null);
   const emailRef = useRef<HTMLInputElement>(null);
   const subjectRef = useRef<HTMLInputElement>(null);
   const messageRef = useRef<HTMLTextAreaElement>(null);
   const copyTimer = useRef<number | null>(null);
+  const draftCopyTimer = useRef<number | null>(null);
   const statusTimer = useRef<number | null>(null);
 
   useEffect(() => {
     return () => {
       if (copyTimer.current) window.clearTimeout(copyTimer.current);
+      if (draftCopyTimer.current) window.clearTimeout(draftCopyTimer.current);
       if (statusTimer.current) window.clearTimeout(statusTimer.current);
     };
   }, []);
@@ -102,8 +105,7 @@ export function ContactSection() {
     copyTimer.current = window.setTimeout(() => setCopied(false), 2000);
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+  const validateAndFocus = () => {
     const nextErrors = validate(values);
     setErrors(nextErrors);
 
@@ -119,13 +121,38 @@ export function ContactSection() {
         message: messageRef,
       };
       refs[firstError].current?.focus();
-      return;
+      return false;
     }
 
+    return true;
+  };
+
+  const buildDraftBody = () =>
+    `${values.message.trim()}\n\n—\n${values.name.trim()}\n${values.email.trim()}`;
+
+  const handleCopyDraft = async () => {
+    if (!validateAndFocus()) return;
+    const formatted = `To: ${PROFILE.email}\nSubject: ${values.subject.trim()}\n\n${buildDraftBody()}`;
+    try {
+      await copyText(formatted);
+      setCopiedDraft(true);
+      showToast("Draft copied — paste into any email app");
+      if (draftCopyTimer.current) window.clearTimeout(draftCopyTimer.current);
+      draftCopyTimer.current = window.setTimeout(
+        () => setCopiedDraft(false),
+        2000,
+      );
+    } catch {
+      showToast(`Could not copy — email is ${PROFILE.email}`);
+    }
+  };
+
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!validateAndFocus()) return;
+
     const subject = encodeURIComponent(values.subject.trim());
-    const body = encodeURIComponent(
-      `${values.message.trim()}\n\n—\n${values.name.trim()}\n${values.email.trim()}`,
-    );
+    const body = encodeURIComponent(buildDraftBody());
     window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
     setStatus("opening");
     showToast("Opening your email app — draft ready to send");
@@ -391,20 +418,40 @@ export function ContactSection() {
                       )}
                     </div>
 
-                    <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                      <button
-                        type="submit"
-                        className="group inline-flex h-12 items-center justify-center gap-2.5 rounded-full bg-panel-cta px-6 text-sm font-semibold text-panel-cta-fg transition-colors duration-300 hover:bg-panel-cta-hover"
-                      >
-                        <Send
-                          className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                          strokeWidth={2}
-                        />
-                        Open email draft
-                      </button>
-                      <p className="max-w-[28ch] text-xs leading-relaxed text-panel-muted">
-                        No server involved — this opens your mail app with the
-                        message pre-filled.
+                    <div className="flex flex-col gap-4">
+                      <div className="flex flex-wrap items-center gap-3">
+                        <button
+                          type="submit"
+                          className="group inline-flex h-12 items-center justify-center gap-2.5 rounded-full bg-panel-cta px-6 text-sm font-semibold text-panel-cta-fg transition-colors duration-300 hover:bg-panel-cta-hover"
+                        >
+                          <Send
+                            className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                            strokeWidth={2}
+                          />
+                          Open email draft
+                        </button>
+                        <button
+                          type="button"
+                          onClick={handleCopyDraft}
+                          className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-panel-line px-5 text-sm font-medium text-panel-fg transition-colors duration-300 hover:border-panel-fg/45 hover:bg-panel-fg/[0.06]"
+                        >
+                          {copiedDraft ? (
+                            <Check
+                              className="size-4 text-panel-accent"
+                              strokeWidth={2.2}
+                            />
+                          ) : (
+                            <Copy
+                              className="size-4 text-panel-muted"
+                              strokeWidth={1.8}
+                            />
+                          )}
+                          {copiedDraft ? "Draft copied" : "Copy draft"}
+                        </button>
+                      </div>
+                      <p className="text-xs leading-relaxed text-panel-muted">
+                        No server involved — open your mail app or copy the
+                        formatted draft to paste into webmail.
                       </p>
                     </div>
 
