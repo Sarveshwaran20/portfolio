@@ -64,11 +64,12 @@ export function AboutSection() {
                   <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff8b67]">
                     Personal motto
                   </p>
-                  <blockquote className="mt-3 font-serif text-[clamp(1.7rem,2.8vw,2.35rem)] italic leading-[1.08] tracking-[-0.015em]">
-                    “God fights on the side with the best artillery.”
+                  <blockquote className="mt-3 font-serif text-[clamp(1.45rem,2.35vw,2rem)] italic leading-[1.12] tracking-[-0.015em]">
+                    “The wars of tomorrow will be fought with algorithms,
+                    autonomous systems, and artificial intelligence.”
                   </blockquote>
                   <p className="mt-4 font-mono text-[9.5px] uppercase tracking-[0.18em] text-white/55">
-                    — Napoleon Bonaparte
+                    — Rajnath Singh
                   </p>
                 </div>
               </div>
