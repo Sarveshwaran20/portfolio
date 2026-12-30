@@ -1,17 +1,17 @@
 {
   "username": "Sarveshwaran20",
-  "updatedAt": "2026-12-29T08:00:00+05:30",
+  "updatedAt": "2026-12-30T08:00:00+05:30",
   "streakDays": 5,
   "github": {
     "publicRepos": 66,
-    "followers": 56,
+    "followers": 57,
     "totalStars": 7,
     "latestRepo": {
-      "name": "portfolio",
-      "description": "Personal portfolio website built with Next.js 16, Tailwind CSS, and Motion",
+      "name": "blackwire-osint",
+      "description": "BLACKWIRE — Global OSINT & Live Telemetry Command Console (ADS-B, Maritime AIS, SGP4 Satellites, Live HLS Cameras & ONNX Vehicle ML)",
       "language": "TypeScript",
-      "url": "https://github.com/Sarveshwaran20/portfolio",
-      "pushedAt": "2026-12-29T06:33:10Z"
+      "url": "https://github.com/Sarveshwaran20/blackwire-osint",
+      "pushedAt": "2026-12-29T11:38:43Z"
     },
     "topLanguages": [
       "TypeScript",
@@ -21,6 +21,17 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-30",
+      "sequence": 7,
+      "date": "2026-12-30",
+      "category": "Security",
+      "title": "Sanitize logs before you inspect them",
+      "note": "Adversaries deliberately send terminal escape sequences and malformed headers inside probes. Strip control characters and enforce payload caps before storing or rendering captured telemetry.",
+      "metricLabel": "Defense",
+      "metricValue": "ANSI & size guards",
+      "repoSpotlight": "blackwire-osint"
+    },
     {
       "id": "2026-12-29",
       "sequence": 6,
