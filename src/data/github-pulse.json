@@ -1,17 +1,17 @@
 {
   "username": "Sarveshwaran20",
-  "updatedAt": "2026-12-30T08:00:00+05:30",
+  "updatedAt": "2026-12-31T08:00:00+05:30",
   "streakDays": 5,
   "github": {
     "publicRepos": 66,
     "followers": 57,
     "totalStars": 7,
     "latestRepo": {
-      "name": "blackwire-osint",
-      "description": "BLACKWIRE — Global OSINT & Live Telemetry Command Console (ADS-B, Maritime AIS, SGP4 Satellites, Live HLS Cameras & ONNX Vehicle ML)",
+      "name": "portfolio",
+      "description": "Personal portfolio website built with Next.js 16, Tailwind CSS, and Motion",
       "language": "TypeScript",
-      "url": "https://github.com/Sarveshwaran20/blackwire-osint",
-      "pushedAt": "2026-12-29T11:38:43Z"
+      "url": "https://github.com/Sarveshwaran20/portfolio",
+      "pushedAt": "2026-12-30T09:40:26Z"
     },
     "topLanguages": [
       "TypeScript",
@@ -21,6 +21,17 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-31",
+      "sequence": 8,
+      "date": "2026-12-31",
+      "category": "Game Dev",
+      "title": "Fixed timestep for deterministic physics",
+      "note": "Frame rates vary wildly across laptops and monitors, but collision resolution and movement arcs should never depend on delta time alone. Accumulate time and step physics deterministically.",
+      "metricLabel": "Loop",
+      "metricValue": "60Hz fixed tick",
+      "repoSpotlight": "portfolio"
+    },
     {
       "id": "2026-12-30",
       "sequence": 7,
