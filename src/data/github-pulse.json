@@ -1,26 +1,37 @@
 {
   "username": "Sarveshwaran20",
-  "updatedAt": "2026-12-31T08:00:00+05:30",
+  "updatedAt": "2027-01-01T08:00:00+05:30",
   "streakDays": 5,
   "github": {
-    "publicRepos": 66,
+    "publicRepos": 67,
     "followers": 57,
     "totalStars": 7,
     "latestRepo": {
-      "name": "portfolio",
-      "description": "Personal portfolio website built with Next.js 16, Tailwind CSS, and Motion",
+      "name": "harnessgate",
+      "description": "Offline deterministic static scanner for AI coding-agent config files",
       "language": "TypeScript",
-      "url": "https://github.com/Sarveshwaran20/portfolio",
-      "pushedAt": "2026-12-30T09:40:26Z"
+      "url": "https://github.com/Sarveshwaran20/harnessgate",
+      "pushedAt": "2026-12-31T16:29:00Z"
     },
     "topLanguages": [
       "TypeScript",
-      "HTML",
       "JavaScript",
+      "HTML",
       "Python"
     ]
   },
   "entries": [
+    {
+      "id": "2027-01-01",
+      "sequence": 9,
+      "date": "2027-01-01",
+      "category": "Web",
+      "title": "Stream drafts into unsaved buffers",
+      "note": "Developer tools earn trust when they never overwrite work silently. Streaming AI-generated documentation into an untitled buffer lets the author review, edit, and save intentionally.",
+      "metricLabel": "DX",
+      "metricValue": "Non-destructive diff",
+      "repoSpotlight": "harnessgate"
+    },
     {
       "id": "2026-12-31",
       "sequence": 8,
